@@ -1,0 +1,152 @@
+/* ===== GENERAL BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #eef5f5, #e0f2f1);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== SECTION CARD STYLE ===== */
+section {
+    background-color: #ffffff;
+    margin: 40px auto;
+    padding: 40px;
+    width: 85%;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover lift effect */
+section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== HOME SECTION ===== */
+#home {
+    text-align: center;
+    background: linear-gradient(135deg, #0f766e, #0d9488);
+    color: white;
+    border-radius: 20px;
+}
+
+/* Name */
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Degree Line (FIXED VISIBILITY ISSUE) */
+#home h2 {
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 12px;
+}
+
+/* Tagline */
+#home p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    border-left: 5px solid #009688;
+    padding-left: 12px;
+    margin-bottom: 20px;
+    color: #00695c;
+}
+
+/* ===== LIST STYLE ===== */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* ===== PROJECT CARD ===== */
+.project {
+    background: #f1f8f8;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+.project:hover {
+    transform: scale(1.02);
+}
+
+/* ===== IMAGES ===== */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    max-width: 100%;
+}
+
+/* ===== LINKS ===== */
+a {
+    text-decoration: none;
+    color: #009688;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #004d40;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #00695c;
+    color: white;
+    margin-top: 30px;
+}
+
+/* ===== HR LINE ===== */
+hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    width: 85%;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+    section {
+        width: 95%;
+        padding: 25px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    #home h2 {
+        font-size: 16px;
+    }
+
+    #home p {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
